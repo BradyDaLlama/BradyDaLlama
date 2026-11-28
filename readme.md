@@ -1,6 +1,6 @@
 <img src="https://bradydallama.com/images/logos/text.png" alt="BradyDaLlama" />
 
-<img align="left" src="https://png.bradydallama.com/render?outfits=hoodie-yellow,sprout&events=mousearound&size=288&format=gif" width="288">
+<img align="left" src="https://png.bradydallama.com/render?outfits=hoodie-yellow,sprout&events=mousearound>type&size=288&format=gif" width="288">
 
 <br><br><br>
 
